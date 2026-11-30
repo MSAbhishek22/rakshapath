@@ -22,6 +22,7 @@
     <a href="#problem">The problem</a>
     <a href="#junction">The junction</a>
     <a href="#outcome">What changes</a>
+    <a href="#results">Results</a>
     <a href="#model">How it works</a>
   </nav>
 </header>
@@ -164,16 +165,123 @@
     <p class="outcome-line" id="outSentence">The model is warming up…</p>
   </section>
 
+  <!-- ============ RESULTS ============ -->
+  <section id="results" class="results">
+    <p class="eyebrow">RESULTS — COUNTED FROM THE MODEL ITSELF</p>
+    <h2>Ten minutes at the junction, five ways.</h2>
+    <p class="sim-sub">Not estimates, and not typed in by hand: the model's own code was run at this
+      page's default settings — Steady traffic, 7-second pedestrian green — five times for each row
+      below, ten model-minutes a run. The row quoted is the middle run of the five, so every figure
+      in a row comes from the same run and adds up.</p>
+
+    <div class="plate">
+      <p class="plate-label">NEAR-MISSES IN TEN MODEL-MINUTES</p>
+      <div class="table-scroll">
+      <table class="results-table">
+        <thead>
+          <tr><th>Run</th><th>Near-misses</th><th>with people</th><th>two-wheeler cut-ins</th><th>per 100 vehicles</th><th>vehicles through</th><th>people crossed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>No fixes</td><td class="danger-num">43</td><td>32</td><td>11</td><td>10.4</td><td>413</td><td>242</td></tr>
+          <tr><td>Refuge island only</td><td>25</td><td>5</td><td>20</td><td>6.2</td><td>404</td><td>223</td></tr>
+          <tr><td>Stop box only</td><td>33</td><td>33</td><td>0</td><td>8.2</td><td>402</td><td>232</td></tr>
+          <tr><td>Rumble strips only</td><td class="danger-num">80</td><td>43</td><td>37</td><td>20.1</td><td>399</td><td>231</td></tr>
+          <tr class="total-row"><td>All three fixes</td><td>8</td><td>8</td><td>0</td><td>1.9</td><td>418</td><td>228</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="method"><b>What the table says.</b> All three fixes together take the count from 43 to 8,
+        and the rate from 10.4 to 1.9 per 100 vehicles — while the junction moves as much traffic as
+        before: 418 vehicles through against 413, and 228 people crossed against 242. Each fix does its
+        own job: the island takes near-misses with people from 32 to 5; the stop box takes cut-ins to
+        zero — in this run, and in every run made with the box on.</p>
+      <p class="method"><b>The line nobody would print.</b> Rumble strips alone scored <i>worse</i> than no
+        fix at all — 80 near-misses against 43, and 61–83 across their five runs against 32–60 with
+        nothing switched on. The model's own rules explain it: slower approaches mean longer queues and
+        more time spent beside the crossings while people are still on them, and longer queues are what
+        filtering riders feed on. In this model the strips earn their place only as part of the three.
+        Across the five no-fix runs the total ranged 32–60; across the five all-fixes runs, 5–11.</p>
+      <p class="method"><b>And waiting time?</b> The model keeps no waiting-time record — no vehicle in it
+        carries a clock — so this page prints no "time saved" figure. What it counts is above.</p>
+    </div>
+
+    <div class="plate throughput">
+      <p class="plate-label">THROUGHPUT BY PHASE — VEHICLES LEAVING THE JUNCTION (NO-FIX RUN · ALL-FIXES RUN)</p>
+      <ul class="stat-lines phase-lines">
+        <li>North–South green · 14 s <b>138 · 144</b></li>
+        <li>East–West green · 14 s <b>135 · 149</b></li>
+        <li>Walk phase · 7 s — entered on green, still clearing <b>105 · 88</b></li>
+        <li>Both ambers · 2 × 2.5 s <b>35 · 37</b></li>
+        <li>Per full 47-second cycle <b>≈32 vehicles · ≈19 people across</b></li>
+      </ul>
+    </div>
+
+    <h3 class="walk-title">One full cycle, walked</h3>
+    <p class="sim-sub">Six frames from one live run of the junction at the top of this page, paused at
+      each phase change. Nothing was staged or redrawn; the counts in the captions are the model's
+      own record at that moment.</p>
+    <div class="walk-grid">
+      <figure class="plate walk-card">
+        <img src="walk/01-ns-green.jpg" alt="The 3D junction at the start of the cycle, chip reading North–South traffic moving" loading="lazy">
+        <figcaption><b>1 · North–South green — 14 s.</b> Both north and south arms move together; east and west wait at red. The chip counts the phase down from 14.</figcaption>
+      </figure>
+      <figure class="plate walk-card">
+        <img src="walk/02-ns-amber.jpg" alt="The junction in the amber phase, chip reading Amber — north–south slowing" loading="lazy">
+        <figcaption><b>2 · Amber — 2.5 s.</b> North–south traffic clears the junction; 8 vehicles are already through. Amber is short — it belongs to vehicles already moving, not to anyone starting across.</figcaption>
+      </figure>
+      <figure class="plate walk-card">
+        <img src="walk/03-walk.jpg" alt="The junction in the walk phase, chip reading Pedestrians crossing, vehicles held at the stop lines" loading="lazy">
+        <figcaption><b>3 · Walk — 7 s.</b> Every vehicle signal is red and all four crossings open at once. This is the only phase the model gives to people — and the slider above makes it longer or shorter.</figcaption>
+      </figure>
+      <figure class="plate walk-card">
+        <img src="walk/04-ew-green.jpg" alt="The junction as east–west traffic gets the green, chip reading East–West traffic moving" loading="lazy">
+        <figcaption><b>4 · East–West green — 14 s.</b> The turn passes across the junction. Anyone still on a crossing from the walk phase is now standing in moving traffic's path — the moment this page exists for.</figcaption>
+      </figure>
+      <figure class="plate walk-card">
+        <img src="walk/05-ew-amber.jpg" alt="The junction in the east–west amber phase, chip reading Amber — east–west slowing" loading="lazy">
+        <figcaption><b>5 · Amber — 2.5 s.</b> By now 22 vehicles are through and 10 people have finished crossing. This cycle's record so far: no near-misses. The pattern only shows over many cycles — that is what the table above is for.</figcaption>
+      </figure>
+      <figure class="plate walk-card">
+        <img src="walk/06-walk-again.jpg" alt="The junction back at the walk phase, chip reading Pedestrians crossing, the cycle closing" loading="lazy">
+        <figcaption><b>6 · Walk again — the cycle closes.</b> One full cycle: 47 seconds, 24 vehicles through, 10 people across. Then it starts over, unchanged — the model's cycle never adapts, and the honesty notes below say what that leaves out.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ============ HOW THE MODEL WORKS ============ -->
   <section id="model" class="model">
     <p class="eyebrow">HOW THIS MODEL WORKS</p>
     <h2>Simple rules, stated plainly</h2>
+    <div class="plate cycle-plate">
+      <p class="plate-label">THE SIGNAL CYCLE — ONE LOOP, 47 SECONDS AT THE DEFAULT WALK TIME</p>
+      <div class="phase-bars">
+        <div class="phase-row"><span class="phase-name">North–South green</span><span class="phase-track"><span class="phase-bar bar-green" style="width:100%"></span></span><span class="phase-dur">14 s</span></div>
+        <div class="phase-row"><span class="phase-name">Amber</span><span class="phase-track"><span class="phase-bar bar-amber" style="width:18%"></span></span><span class="phase-dur">2.5 s</span></div>
+        <div class="phase-row"><span class="phase-name">Walk — all four crossings</span><span class="phase-track"><span class="phase-bar bar-walk" style="width:50%"></span></span><span class="phase-dur">7 s</span></div>
+        <div class="phase-row"><span class="phase-name">East–West green</span><span class="phase-track"><span class="phase-bar bar-green" style="width:100%"></span></span><span class="phase-dur">14 s</span></div>
+        <div class="phase-row"><span class="phase-name">Amber</span><span class="phase-track"><span class="phase-bar bar-amber" style="width:18%"></span></span><span class="phase-dur">2.5 s</span></div>
+        <div class="phase-row"><span class="phase-name">Walk — all four crossings</span><span class="phase-track"><span class="phase-bar bar-walk" style="width:50%"></span></span><span class="phase-dur">7 s</span></div>
+      </div>
+      <p class="cycle-note">Bar lengths are the phase lengths, to scale. While people walk, every vehicle
+        signal is red. The walk time is the Pedestrian green time slider on this page (4–12 s);
+        every other length is fixed — then the loop starts again.</p>
+    </div>
     <ul class="rules">
       <li><b>Left-hand traffic</b>, one fixed signal cycle: north–south green, amber, a pedestrian phase on all four crossings, then east–west.</li>
       <li><b>Drivers brake for people</b> in their path. If a driver has to brake hard on a green light because someone is still crossing, the model records a near-miss and marks the spot.</li>
       <li><b>Some riders filter.</b> In a queue of two or more at a red light, a two-wheeler may squeeze to the front. Without a stop box it waits inside the junction mouth — and turning traffic sweeps past it.</li>
       <li><b>The school corner matters.</b> Groups of children cross near the school on the north-east corner, and they do not always wait for the lights.</li>
       <li><b>Every fix is mechanical, not magic.</b> The island shortens each crossing stage. The stop box keeps riders visible and in line. Rumble strips lower approach speeds, so braking stays gentle.</li>
+    </ul>
+    <h3 class="honest-title">Honesty notes — what this model simplifies</h3>
+    <ul class="rules honest-list">
+      <li><b>A cycle that never learns.</b> The six phases run at the same lengths all day. A real junction is retimed by the hour, and a smarter one reacts to the queue it can see. This one cannot.</li>
+      <li><b>Drivers who always behave.</b> Every driver stops at the line and brakes for a person in their path. Nobody runs a red light, nobody is distracted, and there are no crashes — a near-miss is counted only when a driver has to brake hard on a green with a person in the corridor ahead.</li>
+      <li><b>Scripted riders.</b> A two-wheeler filters only when a queue of two or more has waited about a second, and then by chance. Real riders judge gaps this model cannot see.</li>
+      <li><b>People at set speeds.</b> Walkers move at fixed speeds — children a little faster, and a fixed share of them (15 in 100; one in four children) deliberately start late. Wheelchairs, crowds, and someone stopping mid-crossing are not in the model.</li>
+      <li><b>A chosen recipe for traffic.</b> About half cars, three in ten two-wheelers, the rest auto-rickshaws and buses, arriving at random — not counted from any real road, and not platooned by a neighbouring signal.</li>
+      <li><b>No clock on waiting.</b> The model records near-misses, throughput and crossings — never delay. Nothing on this page claims a time saving.</li>
+      <li><b>Model units, not measurements.</b> Speeds, braking and distances were picked so the pattern reads clearly on screen. They were not measured at a real junction.</li>
     </ul>
     <p class="honest">Honest note: this is a <b>teaching model with simple rules</b>. It does not use real traffic data,
       and it does not predict what any real junction will do. It exists so the pattern of near-misses —

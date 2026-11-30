@@ -180,11 +180,50 @@ section { padding: 34px 0 8px; }
   color: var(--ink-soft); font-size: 0.9rem;
 }
 
+/* ---------- results ---------- */
+.table-scroll { overflow-x: auto; }
+.results-table { border-collapse: collapse; width: 100%; font-size: 0.94rem; min-width: 560px; }
+.results-table th, .results-table td {
+  text-align: right; padding: 7px 10px; font-variant-numeric: tabular-nums;
+  border-top: 1.5px dashed rgba(28, 43, 57, 0.3);
+}
+.results-table thead th { border-top: 0; color: var(--ink-soft); font-size: 0.8rem; letter-spacing: 0.04em; }
+.results-table th:first-child, .results-table td:first-child { text-align: left; font-weight: 650; }
+.results-table .danger-num { color: var(--red); font-weight: 800; }
+.results-table .total-row td { border-top: 2.5px solid var(--line); font-weight: 800; }
+.method { max-width: 76ch; margin: 14px 0 0; font-size: 0.97rem; }
+.throughput { margin-top: 16px; }
+.phase-lines { border-top: 0; margin-top: 0; padding-top: 0; }
+.walk-title { font-size: 1.2rem; font-weight: 800; margin: 26px 0 4px; letter-spacing: -0.01em; }
+.walk-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+.walk-card { margin: 0; padding: 10px; }
+.walk-card img { display: block; width: 100%; height: auto; border: 2px solid var(--line); border-radius: 6px; }
+.walk-card figcaption { font-size: 0.92rem; margin-top: 9px; padding: 0 4px 4px; }
+
+/* ---------- signal cycle diagram ---------- */
+.cycle-plate { max-width: 76ch; margin: 6px 0 18px; }
+.phase-bars { display: grid; gap: 8px; }
+.phase-row { display: grid; grid-template-columns: 178px 1fr 46px; align-items: center; gap: 12px; }
+.phase-name { font-size: 0.92rem; font-weight: 650; }
+.phase-track { display: block; }
+.phase-bar { display: block; height: 16px; border: 2px solid var(--line); border-radius: 4px; }
+.bar-green { background: var(--green); }
+.bar-amber { background: var(--amber); }
+.bar-walk { background: var(--ink); }
+.phase-dur { font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
+.cycle-note { margin: 12px 0 0; font-size: 0.94rem; color: var(--ink-soft); }
+
+/* ---------- honesty notes ---------- */
+.honest-title { font-size: 1.15rem; font-weight: 800; margin: 24px 0 2px; letter-spacing: -0.01em; }
+.honest-list { margin-top: 6px; }
+
 /* ---------- responsive ---------- */
 @media (max-width: 1020px) {
   .sim-layout { grid-template-columns: 1fr; }
   #scene { height: 480px; }
   .cards, .outcome-grid { grid-template-columns: 1fr; }
+  .walk-grid { grid-template-columns: 1fr; }
+  .phase-row { grid-template-columns: 128px 1fr 42px; }
 }
 @media (max-width: 560px) {
   #scene { height: 400px; }
